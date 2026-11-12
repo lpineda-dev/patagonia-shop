@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@700;800&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet">
+<meta name="description" content="Patagonia Shop: ropa para trekking y escalada, diseñada y confeccionada en Perú. Compra en línea con envíos a todo el país.">
+<meta name="theme-color" content="#082D50">
+<meta property="og:title" content="Patagonia Shop">
+<meta property="og:description" content="Ropa resistente para trekking y escalada, hecha en Perú.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Catálogo | Patagonia Shop</title></head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark"><div class="container">
+  <a class="navbar-brand" href="index.html">PATAGONIA <span>SHOP</span></a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu">
+    <ul class="navbar-nav mx-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html#categorias">Categorías</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#destacados">Destacados</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#nosotros">Nosotros</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#pagos">Pagos</a></li>
+      <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+    </ul>
+    <button id="cartBtn" aria-label="Carrito"><i class="bi bi-bag"></i><span id="cartCount">0</span></button>
+  </div></div></nav>
+<header class="encabezado-pagina"><div class="container"><h1>Catálogo</h1><p class="mb-0">Toda nuestra ropa de trekking y escalada.</p></div></header>
+<section><div class="container">
+  <div class="row g-3 mb-4 align-items-center">
+    <div class="col-lg-8 d-flex flex-wrap gap-2">
+      <button class="btn filtro active" data-cat="Todos">Todos</button>
+      <button class="btn filtro" data-cat="Casacas">Casacas</button>
+      <button class="btn filtro" data-cat="Pantalones">Pantalones</button>
+      <button class="btn filtro" data-cat="Térmica">Térmica</button>
+      <button class="btn filtro" data-cat="Accesorios">Accesorios</button>
+    </div>
+    <div class="col-lg-4"><input id="buscar" type="search" class="form-control" placeholder="Buscar prenda" aria-label="Buscar prenda"></div>
+  </div>
+  <div class="row g-4" id="catalogo"></div>
+</div></section>
+<footer><div class="container"><div class="row g-4">
+  <div class="col-md-4"><h4>Patagonia Shop</h4><p>Ropa para trekking y escalada, diseñada y confeccionada en Perú.</p></div>
+  <div class="col-md-4"><h4>Tienda</h4><ul class="list-unstyled"><li><a href="catalogo.html">Catálogo completo</a></li><li><a href="index.html#pagos">Medios de pago</a></li><li><a href="index.html#nosotros">Quiénes somos</a></li></ul></div>
+  <div class="col-md-4" id="contacto"><h4>Contacto</h4><p class="mb-1">[correo@patagonia.pe]</p><p class="mb-1">[+51 000 000 000]</p><p>[Redes sociales]</p></div>
+</div><hr><p class="small mb-0">© 2026 Patagonia Shop. Proyecto académico – Introducción a las TICS.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/productos.js"></script><script src="js/main.js"></script>
+</body></html>
