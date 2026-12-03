@@ -1,13 +1,10 @@
 # Patagonia Shop
-Sitio estático (HTML + CSS + JS + Bootstrap). No requiere build.
+HTML + CSS + JS + Bootstrap, Supabase (base de datos e imágenes), Vercel (hosting). Pago simulado.
 
-## Desplegar en Vercel
-1. Sube esta carpeta a un repositorio de GitHub (los archivos deben quedar en la raíz del repo).
-2. En vercel.com: Add New > Project > importa el repositorio.
-3. Framework Preset: **Other**. Build Command y Output Directory: vacíos. Deploy.
-(Alternativa: `npx vercel --prod` desde esta carpeta.)
+## Configurar
+1. Supabase: ejecutar `sql/schema.sql` (o `sql/migracion.sql` si ya tenías una versión anterior). Copiar URL y anon key en `js/config.js`.
+2. Admin (`/admin`): usuario `admin`, clave `patagonia2026` (se cambia en `js/admin.js`).
+3. Imágenes fijas de la landing: `img/inicio.jpg` e `img/nosotros.jpeg`.
 
-## Pendientes
-- Reemplazar placeholders `.img-ph` por imágenes en /img
-- Definir medios de pago (sección #pagos)
-- Conectar productos a la BD (js/productos.js)
+## Desplegar
+Cada `git push` a GitHub despliega solo en Vercel. No hay variables de entorno ni carpeta `api/`.

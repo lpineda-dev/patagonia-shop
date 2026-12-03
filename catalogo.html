@@ -9,11 +9,11 @@
 <meta property="og:title" content="Patagonia Shop">
 <meta property="og:description" content="Ropa resistente para trekking y escalada, hecha en Perú.">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/Logo.png" type="image/png">
 <title>Catálogo | Patagonia Shop</title></head>
 <body>
 <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark"><div class="container">
-  <a class="navbar-brand" href="index.html">PATAGONIA <span>SHOP</span></a>
+  <a class="navbar-brand" href="index.html"><img src="img/Logo.png" alt="Patagonia Shop" class="logo" onerror="this.replaceWith(document.createTextNode('PATAGONIA SHOP'))"></a>
   <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
   <div class="collapse navbar-collapse" id="menu">
     <ul class="navbar-nav mx-auto">
@@ -23,7 +23,7 @@
       <li class="nav-item"><a class="nav-link" href="index.html#pagos">Pagos</a></li>
       <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
     </ul>
-    <button id="cartBtn" aria-label="Carrito"><i class="bi bi-bag"></i><span id="cartCount">0</span></button>
+    <a id="cartBtn" href="carrito.html" aria-label="Carrito"><i class="bi bi-bag"></i><span id="cartCount">0</span></a>
   </div></div></nav>
 <header class="encabezado-pagina"><div class="container"><h1>Catálogo</h1><p class="mb-0">Toda nuestra ropa de trekking y escalada.</p></div></header>
 <section><div class="container">
@@ -43,7 +43,7 @@
   <div class="col-md-4"><h4>Patagonia Shop</h4><p>Ropa para trekking y escalada, diseñada y confeccionada en Perú.</p></div>
   <div class="col-md-4"><h4>Tienda</h4><ul class="list-unstyled"><li><a href="catalogo.html">Catálogo completo</a></li><li><a href="index.html#pagos">Medios de pago</a></li><li><a href="index.html#nosotros">Quiénes somos</a></li></ul></div>
   <div class="col-md-4" id="contacto"><h4>Contacto</h4><p class="mb-1">[correo@patagonia.pe]</p><p class="mb-1">[+51 000 000 000]</p><p>[Redes sociales]</p></div>
-</div><hr><p class="small mb-0">© 2026 Patagonia Shop. Todos los derechos reservados.</p></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/productos.js"></script><script src="js/main.js"></script>
+</div><hr><p class="small mb-0">© 2026 Patagonia Shop. Proyecto académico – Introducción a las TICS. · <a href="admin.html">Administración</a></p></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.111.0"></script> <script src="js/config.js"></script><script src="js/productos.js"></script><script src="js/validaciones.js"></script><script src="js/main.js"></script> 
 </body></html>

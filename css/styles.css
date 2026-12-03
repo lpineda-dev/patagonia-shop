@@ -79,3 +79,38 @@ footer a:hover{color:var(--terracota)}
 .filtro.active{background:var(--azul);color:#fff}
 .filtro{border:1px solid var(--azul);color:var(--azul);font-family:var(--f-etiqueta);font-weight:700;background:transparent}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== Carrito, formularios y admin ===== */
+#cartBtn{text-decoration:none;display:inline-block}
+.prod img.ph-prod{width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:6px 6px 0 0;display:block}
+.resumen{background:#fff;border:1px solid var(--glaciar);border-radius:6px;padding:1.5rem;position:sticky;top:90px}
+.form-control:focus,.form-select:focus{border-color:var(--azul);box-shadow:0 0 0 .2rem rgba(8,45,80,.2)}
+main section,#panel{padding-top:0;padding-bottom:0}
+
+/* Producto sin stock */
+.sin-stock img,.sin-stock .img-ph{opacity:.4}
+.sin-stock h3,.sin-stock .precio{color:#7a7f80}
+
+/* Imágenes reales de la landing y categorías */
+img.ph-hero,img.ph-wide{width:100%;object-fit:cover;border-radius:6px;display:block}
+img.ph-cat{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;display:block}
+.chip-pago{background:#fff;border:1px solid var(--azul);color:var(--azul);font-family:var(--f-etiqueta);font-weight:700;padding:.5rem 1rem;border-radius:4px}
+.chip-pago i{color:var(--terracota);margin-right:.35rem}
+
+/* Pasos de compra y métodos de pago */
+.pasos{display:flex;gap:.5rem;list-style:none;padding:0;margin:0 0 1.5rem;flex-wrap:wrap}
+.pasos li{font-family:var(--f-etiqueta);font-weight:700;padding:.4rem .9rem;border-radius:4px;background:var(--glaciar);color:var(--carbon)}
+.pasos li.activo{background:var(--azul);color:#fff}
+.pasos li.hecho{background:var(--musgo);color:#fff}
+.metodo{background:#fff;border:2px solid var(--glaciar);border-radius:6px;padding:1rem;margin-bottom:.75rem}
+.metodo.activo{border-color:var(--terracota)}
+.metodo label{cursor:pointer;font-weight:500;display:flex;align-items:center;gap:.6rem;margin:0;width:100%}
+.metodo label i{color:var(--terracota);font-size:1.2rem}
+.metodo-panel{margin-top:1rem;padding-top:1rem}
+.metodo > .metodo-panel{border-top:1px solid var(--glaciar)}
+.pago-card{background:#fff;border-radius:6px;padding:1.5rem;height:100%;border-top:4px solid var(--terracota)}
+.pago-card i{font-size:2rem;color:var(--azul)}
+.pago-card h3{font-size:1.1rem;margin:.6rem 0 .4rem}
+
+/* Logo */
+.navbar-brand img.logo{height:38px;width:auto;display:block}

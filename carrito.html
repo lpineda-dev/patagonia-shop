@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@700;800&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet">
+<meta name="description" content="Patagonia Shop: ropa para trekking y escalada, diseñada y confeccionada en Perú. Compra en línea con envíos a todo el país.">
+<meta name="theme-color" content="#082D50">
+<meta property="og:title" content="Patagonia Shop">
+<meta property="og:description" content="Ropa resistente para trekking y escalada, hecha en Perú.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/Logo.png" type="image/png">
+<title>Tu compra | Patagonia Shop</title></head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark"><div class="container">
+  <a class="navbar-brand" href="index.html"><img src="img/Logo.png" alt="Patagonia Shop" class="logo" onerror="this.replaceWith(document.createTextNode('PATAGONIA SHOP'))"></a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu">
+    <ul class="navbar-nav mx-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html#categorias">Categorías</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#destacados">Destacados</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#nosotros">Nosotros</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html#pagos">Pagos</a></li>
+      <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+    </ul>
+    <a id="cartBtn" href="carrito.html" aria-label="Carrito"><i class="bi bi-bag"></i><span id="cartCount">0</span></a>
+  </div></div></nav>
+<header class="encabezado-pagina"><div class="container"><h1>Tu compra</h1></div></header>
+<section><div class="container" id="contenido">
+  <div id="carritoVacio" class="text-center d-none"><p>Tu carrito está vacío.</p><a href="catalogo.html" class="btn btn-terracota">Ir al catálogo</a></div>
+
+  <div id="flujo" class="d-none">
+    <ol class="pasos" id="pasos">
+      <li data-p="1">1 · Carrito</li><li data-p="2">2 · Tus datos</li><li data-p="3">3 · Pago</li><li data-p="4">4 · Pedido listo</li>
+    </ol>
+    <div id="msgFlujo" role="alert" aria-live="polite"></div>
+
+    <div class="row g-5" id="filaPrincipal">
+      <div class="col-lg-8">
+
+        <!-- PASO 1: carrito -->
+        <div id="paso1">
+          <h2 class="h4 mb-3">Tu carrito</h2>
+          <ul class="list-unstyled" id="listaCarrito"></ul>
+          <div class="text-end mt-3">
+            <a href="catalogo.html" class="btn btn-outline-secondary me-2">Seguir comprando</a>
+            <button type="button" class="btn btn-terracota" id="sig1">Continuar</button>
+          </div>
+        </div>
+
+        <!-- PASO 2: datos del cliente -->
+        <div id="paso2" class="d-none">
+          <h2 class="h4 mb-3">Tus datos de envío</h2>
+          <form id="formDatos" autocomplete="off">
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label" for="nombre">Nombres</label><input class="form-control" id="nombre" data-val="nombre" data-solo="letras" maxlength="40" required></div>
+              <div class="col-md-6"><label class="form-label" for="apellidos">Apellidos</label><input class="form-control" id="apellidos" data-val="nombre" data-solo="letras" maxlength="40" required></div>
+              <div class="col-md-6"><label class="form-label" for="dni">DNI</label><input class="form-control" id="dni" data-val="dni" data-solo="numeros" maxlength="8" inputmode="numeric" required></div>
+              <div class="col-md-6"><label class="form-label" for="telefono">Celular</label><input class="form-control" id="telefono" data-val="telefono" data-solo="numeros" maxlength="9" inputmode="numeric" placeholder="9XXXXXXXX" required></div>
+              <div class="col-12"><label class="form-label" for="email">Correo</label><input type="email" class="form-control" id="email" data-val="email" required></div>
+              <div class="col-md-8"><label class="form-label" for="direccion">Dirección</label><input class="form-control" id="direccion" data-val="direccion" maxlength="80" required></div>
+              <div class="col-md-4"><label class="form-label" for="ciudad">Ciudad</label><input class="form-control" id="ciudad" data-val="nombre" data-solo="letras" maxlength="40" required></div>
+            </div>
+          </form>
+          <div class="text-end mt-4">
+            <button type="button" class="btn btn-outline-secondary me-2" id="atras2">Atrás</button>
+            <button type="button" class="btn btn-terracota" id="sig2">Continuar</button>
+          </div>
+        </div>
+
+        <!-- PASO 3: método de pago (simulado) -->
+        <div id="paso3" class="d-none">
+          <h2 class="h4 mb-1">¿Cómo quieres pagar?</h2>
+          <p class="small mb-3">Pago simulado: no se cobra dinero real.</p>
+
+          <div class="metodo" data-m="tarjeta">
+            <label><input type="radio" name="metodo" value="tarjeta"><i class="bi bi-credit-card"></i> Tarjeta de crédito o débito</label>
+            <div class="metodo-panel d-none" id="panel-tarjeta">
+              <form id="formTarjeta" onsubmit="return false" autocomplete="off">
+                <div class="row g-3">
+                  <div class="col-md-4"><label class="form-label" for="tTipo">Tipo</label><select class="form-select" id="tTipo"><option>crédito</option><option>débito</option></select></div>
+                  <div class="col-md-8"><label class="form-label" for="tTitular">Nombre del titular</label><input class="form-control" id="tTitular" data-val="nombre" data-solo="letras" maxlength="40" required></div>
+                  <div class="col-12"><label class="form-label" for="tNumero">Número de tarjeta</label><input class="form-control" id="tNumero" data-val="tarjeta" data-solo="tarjeta" inputmode="numeric" placeholder="0000 0000 0000 0000" required></div>
+                  <div class="col-6"><label class="form-label" for="tVence">Vence (MM/AA)</label><input class="form-control" id="tVence" data-val="vence" data-solo="vence" inputmode="numeric" placeholder="MM/AA" required></div>
+                  <div class="col-6"><label class="form-label" for="tCvv">CVV</label><input type="password" class="form-control" id="tCvv" data-val="cvv" data-solo="numeros" maxlength="4" inputmode="numeric" required></div>
+                </div>
+                <p class="small mt-3 mb-0">Para probar: <code>4111 1111 1111 1111</code>, cualquier fecha futura y un CVV de 3 dígitos.</p>
+              </form>
+            </div>
+          </div>
+
+          <p class="etiqueta fw-bold mt-4 mb-2">Billeteras digitales</p>
+          <div class="metodo" data-m="yape"><label><input type="radio" name="metodo" value="yape"><i class="bi bi-phone"></i> Yape</label></div>
+          <div class="metodo" data-m="plin"><label><input type="radio" name="metodo" value="plin"><i class="bi bi-phone"></i> Plin</label></div>
+          <div class="metodo-panel d-none text-center" id="panel-qr" style="background:#fff;border:2px solid var(--glaciar);border-radius:6px;padding:1.5rem">
+            <p class="fw-bold mb-2" id="qrTexto"></p>
+            <div id="qrImg" class="d-inline-block p-2 bg-white"></div>
+            <p class="small mt-2 mb-0">Código de operación: <strong id="qrCodigo"></strong><br>Simulación: al continuar se da el pago por recibido.</p>
+          </div>
+
+          <p class="etiqueta fw-bold mt-4 mb-2">Al recibir</p>
+          <div class="metodo" data-m="contraentrega">
+            <label><input type="radio" name="metodo" value="contraentrega"><i class="bi bi-cash-coin"></i> Pago contraentrega</label>
+            <div class="metodo-panel d-none" id="panel-contra"><p class="mb-0">Pagas en efectivo cuando recibas tu pedido. Tu pedido quedará como <strong>pendiente de pago</strong> hasta la entrega.</p></div>
+          </div>
+
+          <div class="text-end mt-4">
+            <button type="button" class="btn btn-outline-secondary me-2" id="atras3">Atrás</button>
+            <button type="button" class="btn btn-terracota" id="sig3">Continuar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4"><div class="resumen">
+        <h2 class="h4">Resumen</h2>
+        <ul class="list-unstyled small" id="resumenItems"></ul>
+        <p class="d-flex justify-content-between fs-5 mb-0"><strong>Total</strong><strong id="total">S/ 0.00</strong></p>
+      </div></div>
+    </div>
+
+    <!-- PASO 4: pedido listo -->
+    <div id="paso4" class="d-none"></div>
+  </div>
+</div></section>
+<footer><div class="container"><div class="row g-4">
+  <div class="col-md-4"><h4>Patagonia Shop</h4><p>Ropa para trekking y escalada, diseñada y confeccionada en Perú.</p></div>
+  <div class="col-md-4"><h4>Tienda</h4><ul class="list-unstyled"><li><a href="catalogo.html">Catálogo completo</a></li><li><a href="index.html#pagos">Medios de pago</a></li><li><a href="index.html#nosotros">Quiénes somos</a></li></ul></div>
+  <div class="col-md-4" id="contacto"><h4>Contacto</h4><p class="mb-1">[correo@patagonia.pe]</p><p class="mb-1">[+51 000 000 000]</p><p>[Redes sociales]</p></div>
+</div><hr><p class="small mb-0">© 2026 Patagonia Shop. Proyecto académico – Introducción a las TICS. · <a href="admin.html">Administración</a></p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.111.0"></script> <script src="js/config.js"></script><script src="js/productos.js"></script><script src="js/validaciones.js"></script><script src="js/main.js"></script> 
+<script src="js/carrito.js"></script>
+</body></html>
