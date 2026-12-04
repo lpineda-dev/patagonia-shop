@@ -8,3 +8,5 @@ HTML + CSS + JS + Bootstrap, Supabase (base de datos e imágenes), Vercel (hosti
 
 ## Desplegar
 Cada `git push` a GitHub despliega solo en Vercel. No hay variables de entorno ni carpeta `api/`.
+
+## Commit
