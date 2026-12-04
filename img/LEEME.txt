@@ -1,6 +1,0 @@
-Imágenes fijas de la landing (si no existen, se muestra un recuadro):
-  inicio.jpg      -> foto principal de la portada (vertical 4:5)
-  nosotros.jpeg   -> foto de la sección "Nosotros" (horizontal 16:10)
-Respeta mayúsculas y extensión exactas (.jpg e .jpeg): Vercel distingue mayúsculas.
-Las fotos de los productos NO van aquí: se suben desde admin.html (Supabase Storage).
-Las categorías de la landing usan automáticamente la foto de su primer producto.

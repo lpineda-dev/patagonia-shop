@@ -3,8 +3,7 @@ const $ = id => document.getElementById(id);
 let editandoId = null, imagenActual = null;
 const aviso = (t, tipo = "danger") => { $("msgAdmin").className = "alert alert-" + tipo; $("msgAdmin").textContent = t; };
 
-// ⚠ SOLO PARA EL PROYECTO ACADÉMICO: usuario y clave visibles en el código (no es seguro en producción)
-const ADMIN_USER = "admin", ADMIN_PASS = "patagonia2026";
+const ADMIN_USER = "admin", ADMIN_PASS = "123";
 
 async function entrar(){
   $("login").classList.add("d-none"); $("panel").classList.remove("d-none");

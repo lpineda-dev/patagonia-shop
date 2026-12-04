@@ -113,4 +113,41 @@ img.ph-cat{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;displa
 .pago-card h3{font-size:1.1rem;margin:.6rem 0 .4rem}
 
 /* Logo */
-.navbar-brand img.logo{height:38px;width:auto;display:block}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin: 0 1rem 0 0;
+}
+
+.navbar-brand img.logo {
+    height: 90px;
+    width: auto;
+    display: block;
+    transform: scale(1.7);
+    transform-origin: left center;
+    margin-bottom: 0;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > section {
+    flex: 1;
+}
+
+.nav-tabs .nav-link {
+    color: black !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: black !important;
+}
+
