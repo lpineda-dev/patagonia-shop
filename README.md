@@ -46,8 +46,3 @@ proyecto/
 - Interactividad mediante JavaScript.
 - Estilos personalizados con CSS.
 - Código organizado y estructurado.
-
-
-## 📄 Licencia
-
-Este proyecto es de uso educativo y personal.
