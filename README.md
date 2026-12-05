@@ -47,9 +47,6 @@ proyecto/
 - Estilos personalizados con CSS.
 - Código organizado y estructurado.
 
-## 👨‍💻 Autor
-
-Desarrollado por: **Tu nombre**
 
 ## 📄 Licencia
 
