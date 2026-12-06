@@ -1,7 +1,3 @@
--- PATAGONIA SHOP · Base de datos (Supabase / PostgreSQL) — versión con pago simulado
--- INSTALACIÓN NUEVA: pegar y ejecutar completo en SQL Editor > New query > Run
--- (si ya habías ejecutado una versión anterior, usa migracion.sql en su lugar)
-
 create table categorias (
   id serial primary key,
   nombre text not null unique
@@ -38,8 +34,8 @@ create table pedidos (
   cliente_id int not null references clientes(id),
   total numeric(10,2) not null,
   metodo_pago text not null check (metodo_pago in ('tarjeta','yape','plin','contraentrega')),
-  referencia_pago text,                       -- ej: "Visa débito ****1111" o "YAPE-4F7K2A" (nunca el número completo)
-  estado text not null default 'pendiente',   -- pendiente (contraentrega) → pagado → enviado → entregado / cancelado
+  referencia_pago text,                       
+  estado text not null default 'pendiente',   
   creado_en timestamptz not null default now()
 );
 create table detalle_pedido (
@@ -49,8 +45,6 @@ create table detalle_pedido (
   cantidad int not null check (cantidad > 0),
   precio_unit numeric(10,2) not null
 );
-
--- Seguridad desactivada a propósito (RLS apagado) para simplificar el proyecto académico.
 
 -- Bucket público para las fotos + permiso para subirlas
 insert into storage.buckets (id, name, public) values ('productos', 'productos', true)

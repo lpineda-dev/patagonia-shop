@@ -1,7 +1,4 @@
--- MIGRACIÓN: si ya ejecutaste una versión anterior de schema.sql, ejecuta SOLO esto.
--- No borra productos, categorías ni clientes.
-
-drop table if exists pagos;                       -- ya no se usa: el pago vive dentro de pedidos
+drop table if exists pagos;
 
 create sequence if not exists pedidos_numero_seq;
 alter table pedidos add column if not exists numero_pedido text unique

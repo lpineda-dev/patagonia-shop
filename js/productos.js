@@ -1,5 +1,3 @@
-// Simulación de la base de datos. Cuando exista la BD, este arreglo
-// se reemplaza por un fetch() a la API y el resto del código no cambia.
 const PRODUCTOS = [
   {id:1, nombre:"Casaca impermeable Cumbre", categoria:"Casacas",    precio:289, etiqueta:"Nuevo"},
   {id:2, nombre:"Casaca softshell Ruta",     categoria:"Casacas",    precio:219, etiqueta:""},
